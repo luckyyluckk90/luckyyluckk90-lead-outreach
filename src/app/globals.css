@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f3efe6;
+  --foreground: #1c1914;
+  --ink: #1c1914;
+  --muted: #6b6458;
+  --panel: #fffaf2;
+  --wash: #ebe4d6;
+  --line: #d9d0bf;
+  --accent: #0f6b5c;
+  --accent-soft: #d7ebe6;
+  --warn: #9a4d1c;
+}
+
+body {
+  color: var(--foreground);
+  background:
+    radial-gradient(ellipse 80% 50% at 10% -10%, #e4f0eb 0%, transparent 55%),
+    radial-gradient(ellipse 60% 40% at 100% 0%, #f0e5d4 0%, transparent 50%),
+    var(--background);
+  font-family: var(--font-body), "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
